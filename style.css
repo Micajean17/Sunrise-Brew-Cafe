@@ -1,0 +1,257 @@
+/* Sunrise Brew Cafe - simple external CSS */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fffaf3;
+    color: #3d2b1f;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #4b2e20;
+    color: white;
+    padding: 22px 8%;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+    letter-spacing: 1px;
+}
+
+header p {
+    margin: 5px 0 0;
+    color: #f2dfc8;
+}
+
+nav {
+    background-color: #6b432d;
+    text-align: center;
+    padding: 12px 8px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    padding: 8px 12px;
+    margin: 3px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #d6a56d;
+    color: #3d2b1f;
+}
+
+.hero {
+    background: linear-gradient(rgba(35, 22, 14, 0.55), rgba(35, 22, 14, 0.55)),
+                url("https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1600&q=80");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h2 {
+    font-size: 42px;
+    margin: 0 0 12px;
+}
+
+.hero p {
+    font-size: 18px;
+    max-width: 650px;
+    margin: 0 auto 22px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #d6a56d;
+    color: #3d2b1f;
+    text-decoration: none;
+    padding: 11px 22px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.button:hover {
+    background-color: #f0c994;
+}
+
+.container {
+    width: 84%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+h2, h3 {
+    color: #6b432d;
+}
+
+.page-title {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.card {
+    background-color: white;
+    border: 1px solid #ead9c7;
+    border-radius: 8px;
+    padding: 18px;
+    flex: 1 1 230px;
+    max-width: 340px;
+    box-shadow: 0 2px 7px rgba(0, 0, 0, 0.06);
+}
+
+.card img, .gallery img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.menu-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.menu-table th, .menu-table td {
+    border: 1px solid #e5d2bd;
+    padding: 12px;
+    text-align: left;
+}
+
+.menu-table th {
+    background-color: #6b432d;
+    color: white;
+}
+
+.menu-table tr:nth-child(even) {
+    background-color: #f7eee4;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.gallery img {
+    height: 220px;
+}
+
+.info-box {
+    background-color: #f3e5d5;
+    padding: 20px;
+    border-left: 5px solid #b77b45;
+    border-radius: 5px;
+    margin: 18px 0;
+}
+
+footer {
+    background-color: #4b2e20;
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+    margin-top: 45px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+.small-note {
+    font-size: 14px;
+    color: #725b49;
+}
+
+form {
+    background-color: white;
+    padding: 22px;
+    border: 1px solid #ead9c7;
+    border-radius: 8px;
+    max-width: 650px;
+    margin: auto;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #cdb9a4;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+textarea {
+    min-height: 100px;
+}
+
+button {
+    background-color: #6b432d;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    margin-top: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #8b5b3c;
+}
+
+@media screen and (max-width: 700px) {
+    header h1 {
+        font-size: 26px;
+    }
+
+    nav a {
+        padding: 7px 8px;
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 70px 15px;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .container {
+        width: 92%;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media screen and (max-width: 450px) {
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+}
